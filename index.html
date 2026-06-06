@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velona Tea | Pure Ceylon Tea</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>VELONA TEA</h1>
+        <p>The Taste of Pure Ceylon</p>
+        <a href="#products" class="btn">Shop Now</a>
+    </div>
+</header>
+
+<section class="about">
+    <h2>Why Velona Tea?</h2>
+
+    <p>
+        Sri Lanka is famous worldwide for producing premium Ceylon Tea.
+        Much of the finest tea is exported overseas, making it difficult
+        for local consumers to enjoy the same quality.
+    </p>
+
+    <p>
+        Velona Tea brings carefully selected BOPF tea directly from trusted
+        Sri Lankan tea factories, allowing you to experience rich flavor,
+        beautiful color, and authentic Ceylon tea quality.
+    </p>
+</section>
+
+<section id="products">
+
+<h2>Our Products</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="images/tea-1kg.jpg">
+<h3>1kg BOPF Tea</h3>
+<p>Rs. 2800</p>
+<button onclick="addToCart('1kg BOPF Tea',2800)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/tea-500g.jpg">
+<h3>500g BOPF Tea</h3>
+<p>Rs. 1475</p>
+<button onclick="addToCart('500g BOPF Tea',1475)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/tea-250g.jpg">
+<h3>250g BOPF Tea</h3>
+<p>Rs. 750</p>
+<button onclick="addToCart('250g BOPF Tea',750)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/tea-150g.jpg">
+<h3>150g BOPF Tea</h3>
+<p>Rs. 450</p>
+<button onclick="addToCart('150g BOPF Tea',450)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/green-tea.jpg">
+<h3>150g Green Tea</h3>
+<p>Rs. 550</p>
+<button onclick="addToCart('150g Green Tea',550)">Add to Cart</button>
+</div>
+
+</div>
+
+</section>
+
+<section class="cart">
+
+<h2>Your Order</h2>
+
+<div id="cartItems"></div>
+
+<h3 id="total">Total: Rs. 0</h3>
+
+<input type="text" id="name" placeholder="Your Name">
+
+<input type="text" id="address" placeholder="Delivery Address">
+
+<button class="orderBtn" onclick="checkout()">
+Order via WhatsApp
+</button>
+
+</section>
+
+<footer>
+<p>Velona Tea © 2025</p>
+<p>WhatsApp: 0743248794</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
